@@ -139,6 +139,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: hishtory
+  visiblename: hishtory
+  version: "0.335"
+  origversion: null
+  status: newest
+  summary: 'Your shell history: synced, queryable, and in context'
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: hishtory
   visiblename: hishtory
