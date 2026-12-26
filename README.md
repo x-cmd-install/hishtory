@@ -48,12 +48,12 @@ Total: **16,204** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-30 | 0 | 1 | 12 | 1 | 3 | 0 |
-| last720d | 2025-01-04 | 12 | 32 | 20 | 8 | 11 | 78 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-31 | 0 | 1 | 12 | 1 | 3 | 0 |
+| last720d | 2025-01-05 | 12 | 30 | 20 | 8 | 11 | 78 |
 
 ## Release assets
 
@@ -82,6 +82,15 @@ Total: **16,204** lines of code across **72** files in the top 5 languages.
 | [hishtory-server-linux-arm](https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-server-linux-arm) | 60.6 MiB | `native/linux/arm` |
 | [hishtory-server-linux-arm64](https://github.com/ddworken/hishtory/releases/download/v0.335/hishtory-server-linux-arm64) | 63.5 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/hishtory). **18** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.335` | ✅ latest |
+| Nix unstable | `0.335` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for hishtory lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hishtory` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +100,4 @@ Install metadata for hishtory lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:34:53Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:18:54Z._
